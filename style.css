@@ -1,0 +1,103 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #d4f7d4, #a9e8a9);
+  }
+
+  .calculator {
+    width: 330px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    border-radius: 25px;
+    box-shadow: 0 8px 30px rgba(0, 100, 0, 0.25);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .display {
+    width: 100%;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+    margin-bottom: 20px;
+    text-align: right;
+    font-size: 2em;
+    padding: 15px;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+    overflow-x: auto;
+  }
+
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    width: 100%;
+  }
+
+  button {
+    padding: 18px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #b8eeb8, #d6fcd6);
+    box-shadow: 4px 4px 10px #a3d8a3, -4px -4px 10px #f0fff0;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+  }
+
+  button:hover {
+    background: linear-gradient(145deg, #c3f3c3, #e3ffe3);
+    transform: translateY(-2px);
+  }
+
+  button:active {
+    transform: translateY(1px);
+    box-shadow: inset 2px 2px 5px #9bcf9b, inset -2px -2px 5px #eaffea;
+  }
+
+  .equal {
+    background: linear-gradient(145deg, #72d472, #9ff79f);
+    color: white;
+    font-weight: bold;
+  }
+
+  .equal:hover {
+    background: linear-gradient(145deg, #5bc95b, #90f490);
+  }
+
+  .operator {
+    color: #2a8a2a;
+    font-weight: bold;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .calculator { width: 280px; padding: 20px; }
+    .display { height: 60px; font-size: 1.7em; padding: 12px; }
+    button { padding: 15px; font-size: 1em; border-radius: 12px; }
+  }
+
+  @media (max-width: 480px) {
+    body { background: linear-gradient(160deg, #c7f9cc, #9ef4a7); }
+    .calculator { width: 250px; padding: 18px; border-radius: 20px; box-shadow: 0 5px 25px rgba(0, 80, 0, 0.3); }
+    .display { height: 55px; font-size: 1.4em; padding: 10px; }
+    .buttons { gap: 10px; }
+    button { padding: 13px; font-size: 0.9em; border-radius: 10px; }
+  }
+
+  @media (max-width: 360px) {
+    .calculator { width: 220px; padding: 15px; }
+    .display { font-size: 1.2em; padding: 8px; height: 45px; }
+    button { padding: 10px; font-size: 0.85em; }
+  }
